@@ -2,6 +2,9 @@
 
 ![npm](https://img.shields.io/badge/npm-photex--nice--nastaliq-cb3837) ![Format](https://img.shields.io/badge/format-WOFF2-blue) ![Size](https://img.shields.io/badge/size-183%20KB-slate) ![RTL](https://img.shields.io/badge/script-Urdu%20%7C%20RTL-10b981)
 
+> **Live Interactive Preview:** Test all 14 Urdu, Arabic & Persian fonts live at **[https://gaazi.github.io/Urdu-Fonts/](https://gaazi.github.io/Urdu-Fonts/)**
+
+
 Lightweight (183 KB) web font package and CDN-ready CSS stylesheet for Photex Nice Nastaliq Urdu typography.
 
 ## Quick Start (CDN — No Download Needed)
