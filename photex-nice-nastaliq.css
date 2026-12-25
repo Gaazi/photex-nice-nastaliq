@@ -1,17 +1,19 @@
+/* Photex Nice Nastaliq — Web Font Stylesheet */
 @font-face {
   font-family: "Photex-Nice-Nastaliq";
-  src: url(https://cdn.jsdelivr.net/npm/photex-nice-nastaliq/fonts/photex-nice-nastaliq.woff2) format('woff2'),
-       url(https://unpkg.com/photex-nice-nastaliq/fonts/photex-nice-nastaliq.woff2) format('woff2');
-}
-  /* CSS Aplly */
-body {
-    font-family: "Photex-Nice-Nastaliq";
-}
-.post-title {
-  font-family: "Photex-Nice-Nastaliq", "JameelNooriNastaliq", "Mehr", "Nafees", "UrduKhushKhatiBook", "Jameel Khushkhat-LK", "Gulzar", "Noto Nastaliq Urdu", "Amiri";
+  src:
+       url('https://cdn.jsdelivr.net/npm/photex-nice-nastaliq/fonts/photex-nice-nastaliq.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/photex-nice-nastaliq@main/fonts/photex-nice-nastaliq.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-.post-body {
-      font-family: "Photex-Nice-Nastaliq", "JameelNooriNastaliq", "Mehr", "Nafees", "UrduKhushKhatiBook", "Jameel Khushkhat-LK", "Gulzar", "Noto Nastaliq Urdu", "Amiri";
-}   
-
+/* Recommended RTL starter classes */
+.urdu-text,
+.rtl-text {
+  font-family: "Photex-Nice-Nastaliq", "Mehr", "Noto Nastaliq Urdu", "Amiri", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.2;
+}
